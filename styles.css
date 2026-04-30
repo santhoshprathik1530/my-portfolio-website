@@ -225,6 +225,19 @@ img { display: block; max-width: 100%; }
   backdrop-filter: blur(14px);
   box-shadow: 0 20px 60px rgba(0,0,0,0.22);
 }
+.hero-photo-wrap {
+  margin-bottom: 1.4rem;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.03);
+}
+.hero-photo {
+  width: 100%;
+  aspect-ratio: 4 / 4.6;
+  object-fit: cover;
+  object-position: center 28%;
+}
 .hc-row { display: flex; flex-direction: column; gap: 0.35rem; padding: 0.9rem 0; }
 .hc-label {
   font-family: var(--font-mono);
